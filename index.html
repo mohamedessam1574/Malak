@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إلى ملك</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff1f4,#1d0710);--ink:light-dark(#3a0a1a,#ffe6ee);--rose:#e0245e;--deep:light-dark(#7a0f33,#ff8fb1);--card:light-dark(#ffffff,#2c0d19);--soft:light-dark(#ffd3df,#4a1426)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 Cairo,Tahoma,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Aref Ruqaa",serif;line-height:1.1;margin:0;color:var(--deep)}
+h2{font-size:clamp(32px,7vw,48px);text-align:center;margin-bottom:24px}
+section{padding:64px 16px;max-width:1000px;margin:auto}
+button{font:inherit;cursor:pointer;border:0;border-radius:999px;min-height:48px;padding:0 28px;font-weight:700}
+button:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+#hearts{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+#hearts span{position:absolute;bottom:-40px;color:var(--rose);opacity:.55;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+main{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="hearts" aria-hidden="true"></div>
+<main>
+
+<style>
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:40px 16px;background:radial-gradient(circle at 50% 40%,var(--soft),transparent 65%)}
+.big{width:min(70vw,320px);animation:beat 1.4s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.08)}30%{transform:scale(1)}45%{transform:scale(1.06)}}
+.hero h1{font-size:clamp(64px,18vw,130px);margin-top:-12px}
+.hero p{font-size:clamp(18px,4.5vw,24px);margin:8px 0 0}
+.days{margin-top:22px;display:inline-block;background:var(--card);border-radius:18px;padding:10px 22px;box-shadow:0 8px 30px #e0245e22}
+.days b{color:var(--rose);font-size:26px}
+</style>
+<header class="hero">
+<div>
+<svg class="big" viewBox="0 0 100 90" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b95"/><stop offset="1" stop-color="#b3093f"/></linearGradient></defs><path d="M50 86C20 64 2 46 2 26 2 12 13 2 26 2c10 0 18 6 24 14C56 8 64 2 74 2c13 0 24 10 24 24 0 20-18 38-48 60z" fill="url(#g)"/><text x="50" y="44" text-anchor="middle" fill="#fff" font-family="Aref Ruqaa,serif" font-size="20" font-weight="700">م</text></svg>
+<h1>ملك</h1>
+<p>الصفحة دي معمولة عشانك إنتِ بس يا ملوكتي ❤</p>
+<div class="days">بحبك من <b id="count">∞</b> وكل يوم أكتر</div>
+</div>
+</header>
+
+<style>
+.env{display:grid;place-items:center;gap:20px}
+.envelope{width:min(92vw,520px);background:var(--card);border-radius:20px;box-shadow:0 18px 50px #b3093f33;overflow:hidden;cursor:pointer;border:2px solid var(--soft)}
+.flap{background:linear-gradient(135deg,#ff6b95,#b3093f);color:#fff;text-align:center;padding:36px 16px;font-family:"Aref Ruqaa",serif;font-size:30px}
+.letter{max-height:0;overflow:hidden;transition:max-height 1.2s ease;padding:0 26px}
+.open .letter{max-height:900px;padding:22px 26px 30px}
+.letter p{margin:0 0 14px}
+.sign{font-family:"Aref Ruqaa",serif;font-size:26px;color:var(--rose);text-align:left}
+</style>
+<section class="env">
+<h2>جواب ليكِ</h2>
+<div class="envelope" id="env" role="button" tabindex="0" aria-expanded="false">
+<div class="flap">💌 افتحي الجواب</div>
+<div class="letter">
+<p>ملوكتي حبيبتي،</p>
+<p>مش عارف أبدأ منين، بس عارف إن من يوم ما دخلتي حياتي وكل حاجة بقت أحلى. ضحكتك بتنور يومي، وصوتك هو أحلى حاجة بسمعها.</p>
+<p>إنتِ مش بس حبيبتي، إنتِ صاحبتي وأماني والمكان اللي بحس فيه إني في بيتي. ووعد مني إني هفضل جنبك في كل خطوة، في الحلو وفي الصعب.</p>
+<p>بحبك أكتر مما الكلام يقدر يوصف ❤</p>
+<p class="sign">— محمد</p>
+</div>
+</div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}
+.r{perspective:900px;height:170px;background:none;padding:0;border-radius:18px}
+.r .in{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.r.f .in{transform:rotateY(180deg)}
+.r .a,.r .b{position:absolute;inset:0;display:grid;place-items:center;border-radius:18px;padding:16px;backface-visibility:hidden;text-align:center}
+.r .a{background:linear-gradient(135deg,#ff6b95,#c2134a);color:#fff;font-size:44px}
+.r .a small{display:block;font-size:15px;font-weight:600}
+.r .b{background:var(--card);color:var(--ink);transform:rotateY(180deg);border:2px solid var(--soft);font-weight:600;font-size:17px}
+.hint{text-align:center;margin:-12px 0 22px;opacity:.75}
+</style>
+<section>
+<h2>ليه بحبك؟</h2>
+<p class="hint">دوسي على كل قلب</p>
+<div class="grid" id="reasons"></div>
+</section>
+
+<style>
+.ask{text-align:center}
+.ask .q{font-family:"Aref Ruqaa",serif;font-size:clamp(36px,9vw,60px);color:var(--deep);margin-bottom:28px}
+.btns{position:relative;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;min-height:120px}
+#yes{background:var(--rose);color:#fff;font-size:20px;transition:transform .2s}
+#no{background:var(--soft);color:var(--deep);transition:transform .25s}
+#done{display:none;font-family:"Aref Ruqaa",serif;font-size:clamp(34px,8vw,56px);color:var(--rose);margin-top:10px}
+footer{text-align:center;padding:40px 16px 60px;font-family:"Aref Ruqaa",serif;font-size:26px;color:var(--deep)}
+</style>
+<section class="ask">
+<div class="q">تحبيني يا ملوكتي؟</div>
+<div class="btns"><button id="yes">أيوه ❤</button><button id="no">لأ</button></div>
+<div id="done">وأنا بموت فيكِ يا ملوكتي ❤❤❤</div>
+</section>
+<footer>لملوكتي، من قلبي ❤</footer>
+</main>
+
+<script>
+{
+const R=[["إنتِ","ضحكتك اللي بتخلي أي يوم وحش يحلو"],["قلبك","طيبة قلبك اللي مفيش زيها"],["أماني","معاكِ بحس إني في أمان"],["تفاصيلك","كل تفصيلة صغيرة فيكِ بحبها"],["صوتك","صوتك أحلى حاجة بسمعها في يومي"],["إحنا","عشان معاكِ بقيت نسخة أحسن من نفسي"]];
+const g=document.getElementById('reasons');
+g.innerHTML=R.map(([t,s],i)=>`<button class="r" aria-label="سبب ${i+1}"><div class="in"><div class="a"><div>❤<small>${t}</small></div></div><div class="b">${s}</div></div></button>`).join('');
+g.addEventListener('click',e=>{const c=e.target.closest('.r');if(c){c.classList.toggle('f');burst(8)}});
+
+const env=document.getElementById('env');
+const op=()=>{env.classList.add('open');env.setAttribute('aria-expanded','true');burst(14)};
+env.addEventListener('click',op);
+env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();op()}});
+
+const H=document.getElementById('hearts');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function heart(){if(still)return;const s=document.createElement('span');s.textContent=['❤','💕','💖','💗'][Math.random()*4|0];s.style.left=Math.random()*100+'vw';s.style.fontSize=(14+Math.random()*26)+'px';s.style.animationDuration=(6+Math.random()*6)+'s';H.appendChild(s);setTimeout(()=>s.remove(),12500)}
+function burst(n){for(let i=0;i<n;i++)setTimeout(heart,i*60)}
+setInterval(heart,700);
+
+const no=document.getElementById('no'),yes=document.getElementById('yes');let sc=1;
+const run=()=>{const x=(Math.random()-.5)*220,y=(Math.random()-.5)*90;no.style.transform=`translate(${x}px,${y}px)`;sc=Math.min(sc+.15,2);yes.style.transform=`scale(${sc})`};
+no.addEventListener('mouseenter',run);no.addEventListener('click',e=>{e.preventDefault();run()});no.addEventListener('touchstart',e=>{e.preventDefault();run()},{passive:false});
+yes.addEventListener('click',()=>{document.querySelector('.btns').style.display='none';document.getElementById('done').style.display='block';burst(40)});
+}
+</script>
+</body>
+</html>
